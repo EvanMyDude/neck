@@ -1,0 +1,222 @@
+/* fixtheneck.com archive - clean readable styling */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --text: #1a1a2e;
+  --bg: #fafaf8;
+  --accent: #2a5c8a;
+  --accent-light: #e8f0f8;
+  --border: #d4d4d4;
+  --aside-bg: #fff8e1;
+  --illegible-bg: #fff3cd;
+  --section-gap: 2.5rem;
+}
+
+html { font-size: 17px; scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.75;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 3rem 0 2rem;
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+header .subtitle {
+  font-style: italic;
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Navigation / Table of Contents */
+nav.toc {
+  background: var(--accent-light);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.5rem 2rem;
+  margin-bottom: var(--section-gap);
+}
+
+nav.toc h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+  color: var(--accent);
+}
+
+nav.toc ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+nav.toc li {
+  margin-bottom: 0.35rem;
+}
+
+nav.toc a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--accent);
+}
+
+nav.toc a:hover {
+  border-bottom-style: solid;
+}
+
+/* Sections */
+article { margin-bottom: 1rem; }
+
+section {
+  margin-bottom: var(--section-gap);
+  padding-bottom: var(--section-gap);
+  border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child { border-bottom: none; }
+
+h2 {
+  font-size: 1.6rem;
+  color: var(--accent);
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.25rem;
+  color: #333;
+  margin: 1.5rem 0 0.75rem;
+}
+
+h4 {
+  font-size: 1.05rem;
+  color: #444;
+  margin: 1.2rem 0 0.5rem;
+}
+
+p { margin-bottom: 1rem; }
+
+/* Lists */
+ul, ol {
+  margin: 0.5rem 0 1rem 1.5rem;
+}
+
+li { margin-bottom: 0.4rem; }
+
+/* Disclaimer / callout boxes */
+.disclaimer {
+  background: var(--aside-bg);
+  border-left: 4px solid #e6a817;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  font-size: 0.95rem;
+  border-radius: 0 4px 4px 0;
+}
+
+.callout {
+  background: var(--accent-light);
+  border-left: 4px solid var(--accent);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Illegible marker */
+.illegible {
+  background: var(--illegible-bg);
+  padding: 0.15em 0.4em;
+  border-radius: 3px;
+  font-style: italic;
+  font-size: 0.9em;
+  color: #856404;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 1.25rem 0;
+  padding: 0.75rem 1.25rem;
+  color: #444;
+  font-style: italic;
+  background: #f9f9f9;
+  border-radius: 0 4px 4px 0;
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #777;
+  font-style: normal;
+}
+
+/* Figures / Images */
+figure {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* Bold emphasis */
+strong { font-weight: 700; }
+em { font-style: italic; }
+
+.emphasis-block {
+  font-weight: bold;
+  font-size: 1.05rem;
+  text-align: center;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: #f0f7e6;
+  border-radius: 4px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  border-top: 2px solid var(--accent);
+  margin-top: 2rem;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  html { font-size: 15px; }
+  .container { padding: 1rem; }
+  header h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.35rem; }
+}
